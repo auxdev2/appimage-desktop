@@ -1,0 +1,16 @@
+[package]
+name = "appimage-desktop"
+version = "0.1.0"
+edition = "2021"
+description = "Add any AppImage to your application menu, with its own icon"
+license = "MIT"
+repository = "https://github.com/auxdev2/appimage-desktop"
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
